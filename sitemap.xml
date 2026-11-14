@@ -449,4 +449,34 @@
     <priority>0.64</priority>
   </url>
   
+  <!-- Location Specific SEO pages -->
+  <url>
+    <loc>https://sugarcoatsalon.in/services/salon-services-bagalur-bangalore</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sugarcoatsalon.in/services/salon-services-bangalore</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sugarcoatsalon.in/services/salon-services-chikkagubbi-bangalore</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sugarcoatsalon.in/services/salon-services-kannuru-bangalore</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://sugarcoatsalon.in/services/salon-services-kothanur-bangalore</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.80</priority>
+  </url>
 </urlset>
